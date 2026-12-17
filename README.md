@@ -12,7 +12,7 @@ Input image → CLAHE contrast enhancement → Canny edge detection → region c
 
 ## Project files
 
-- `main.py` — Enhances `images/input.jpg` and saves the result to `outputs/adaptive/enhanced_input.jpg`.
+- `main.py` — Enhances `images/input.png` and saves the result to `outputs/adaptive/enhanced_input.jpg`.
 - `evaluate.py` — Evaluates the method on available LOL `eval15` image pairs and reports average PSNR and SSIM.
 - `report_results.py` — Creates comparison figures for selected samples.
 - `requirements.txt` — Lists the Python dependencies.
@@ -27,7 +27,7 @@ Input image → CLAHE contrast enhancement → Canny edge detection → region c
    pip install -r requirements.txt
    ```
 
-3. Place an image named `input.jpg` in the `images/` folder.
+3. Place an image named `input.png` in the `images/` folder.
 4. Run the enhancement:
 
    ```bash
